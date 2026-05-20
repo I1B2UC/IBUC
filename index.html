@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IBUC - Instituto Bíblico O Único Caminho</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1E40AF',
+                        secondary: '#4F46E5',
+                        secretaria: '#0D9488',
+                        financeiro: '#059669',
+                        setor: '#7C3AED',
+                        light: '#F8FAFC',
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-gray-100 font-sans">
+
+    <!-- CABEÇALHO -->
+    <header class="bg-gradient-to-r from-blue-700 to-blue-900 text-white py-6 px-4 shadow-lg">
+        <div class="container mx-auto text-center">
+            <h1 class="text-3xl font-bold mb-1">IBUC</h1>
+            <p class="text-sm opacity-90">Instituto Bíblico O Único Caminho</p>
+        </div>
+    </header>
+
+    <!-- VERSO DO DIA -->
+    <section class="bg-white mx-4 my-4 p-4 rounded-xl shadow text-center">
+        <p class="text-gray-700 italic">"O Senhor é o meu pastor e nada me faltará."</p>
+        <span class="text-xs text-gray-500 mt-2 inline-block">Salmos 23:1</span>
+    </section>
+
+    <!-- MENU PRINCIPAL -->
+    <nav class="container mx-auto px-4 py-6">
+        <h2 class="text-center text-lg font-semibold text-gray-700 mb-6">MENU PRINCIPAL</h2>
+        <div class="grid grid-cols-2 gap-4">
+            <a href="#" class="bg-white rounded-xl shadow p-4 flex flex-col items-center justify-center hover:bg-blue-50 transition-all border-2 border-transparent hover:border-blue-200">
+                <i class="fas fa-home text-2xl text-blue-700 mb-2"></i>
+                <span class="font-medium text-gray-700">Início</span>
+            </a>
+            <a href="#" class="bg-white rounded-xl shadow p-4 flex flex-col items-center justify-center hover:bg-blue-50 transition-all border-2 border-transparent hover:border-blue-200">
+                <i class="fas fa-bible text-2xl text-blue-700 mb-2"></i>
+                <span class="font-medium text-gray-700">Bíblia Online</span>
+            </a>
+            <a href="#" class="bg-white rounded-xl shadow p-4 flex flex-col items-center justify-center hover:bg-blue-50 transition-all border-2 border-transparent hover:border-blue-200">
+                <i class="fas fa-calendar-alt text-2xl text-blue-700 mb-2"></i>
+                <span class="font-medium text-gray-700">Calendário</span>
+            </a>
+            <a href="#" class="bg-white rounded-xl shadow p-4 flex flex-col items-center justify-center hover:bg-blue-50 transition-all border-2 border-transparent hover:border-blue-200">
+                <i class="fas fa-bullhorn text-2xl text-blue-700 mb-2"></i>
+                <span class="font-medium text-gray-700">Mural de Avisos</span>
+            </a>
+            <a href="#modulos" class="bg-white rounded-xl shadow p-4 flex flex-col items-center justify-center hover:bg-blue-50 transition-all border-2 border-transparent hover:border-blue-200">
+                <i class="fas fa-book-open text-2xl text-blue-700 mb-2"></i>
+                <span class="font-medium text-gray-700">Área de Estudo</span>
+            </a>
+            <a href="#" class="bg-white rounded-xl shadow p-4 flex flex-col items-center justify-center hover:bg-blue-50 transition-all border-2 border-transparent hover:border-blue-200">
+                <i class="fas fa-pencil-alt text-2xl text-blue-700 mb-2"></i>
+                <span class="font-medium text-gray-700">Provas Online</span>
+            </a>
+            <a href="#" class="bg-white rounded-xl shadow p-4 flex flex-col items-center justify-center hover:bg-blue-50 transition-all border-2 border-transparent hover:border-blue-200">
+                <i class="fas fa-chart-bar text-2xl text-blue-700 mb-2"></i>
+                <span class="font-medium text-gray-700">Boletim</span>
+            </a>
+            <a href="#login" class="bg-white rounded-xl shadow p-4 flex flex-col items-center justify-center hover:bg-blue-50 transition-all border-2 border-transparent hover:border-blue-200">
+                <i class="fas fa-lock text-2xl text-blue-700 mb-2"></i>
+                <span class="font-medium text-gray-700">Área Restrita</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- SEÇÃO: MÓDULOS -->
+    <section id="modulos" class="container mx-auto px-4 py-8">
+        <h2 class="text-xl font-bold text-center text-gray-800 mb-6 border-b pb-2">ÁREA DE ESTUDO - MÓDULOS</h2>
+        <div class="space-y-4">
+            <div class="bg-white rounded-xl shadow p-4 border-l-4 border-blue-500">
+                <h3 class="font-bold text-lg text-blue-800">📂 MÓDULO 1</h3>
+                <p class="text-sm text-gray-600 mb-2">Crianças de 2 a 5 anos</p>
+                <div class="flex gap-2 mt-3 flex-wrap">
+                    <button class="bg-green-500 text-white px-3 py-1 rounded text-sm flex items-center gap-1"><i class="fas fa-file-pdf"></i> PDF</button>
+                    <button class="bg-purple-500 text-white px-3 py-1 rounded text-sm flex items-center gap-1"><i class="fas fa-image"></i> Foto</button>
+                    <button class="bg-red-500 text-white px-3 py-1 rounded text-sm flex items-center gap-1"><i class="fas fa-video"></i> Vídeo</button>
+                </div>
+            </div>
+            <div class="bg-white rounded-xl shadow p-4 border-l-4 border-green-500">
+                <h3 class="font-bold text-lg text-green-800">📂 MÓDULO 2</h3>
+                <p class="text-sm text-gray-600 mb-2">Crianças de 6 a 8 anos</p>
+                <div class="flex gap-2 mt-3 flex-wrap">
+                    <button class="bg-green-500 text-white px-3 py-1 rounded text-sm flex items-center gap-1"><i class="fas fa-file-pdf"></i> PDF</button>
+                    <button class="bg-purple-500 text-white px-3 py-1 rounded text-sm flex items-center gap-1"><i class="fas fa-image"></i> Foto</button>
+                    <button class="bg-red-500 text-white px-3 py-1 rounded text-sm flex items-center gap-1"><i class="fas fa-video"></i> Vídeo</button>
+                </div>
+            </div>
+            <div class="bg-white rounded-xl shadow p-4 border-l-4 border-yellow-500">
+                <h3 class="font-bold text-lg text-yellow-800">📂 MÓDULO 3</h3>
+                <p class="text-sm text-gray-600 mb-2">Crianças de 9 a 12 anos</p>
+                <div class="flex gap-2 mt-3 flex-wrap">
+                    <button class="bg-green-500 text-white px-3 py-1 rounded text-sm flex items-center gap-1"><i class="fas fa-file-pdf"></i> PDF</button>
+                    <button class="bg-purple-500 text-white px-3 py-1 rounded text-sm flex items-center gap-1"><i class="fas fa-image"></i> Foto</button>
+                    <button class="bg-red-500 text-white px-3 py-1 rounded text-sm flex items-center gap-1"><i class="fas fa-video"></i> Vídeo</button>
+                </div>
+            </div>
+            <div class="bg-white rounded-xl shadow p-4 border-l-4 border-purple-500">
+                <h3 class="font-bold text-lg text-purple-800">📂 MÓDULO 4</h3>
+                <p class="text-sm text-gray-600 mb-2">Adolescentes, Jovens e Adultos</p>
+                <div class="flex gap-2 mt-3 flex-wrap">
+                    <button class="bg-green-500 text-white px-3 py-1 rounded text-sm flex items-center gap-1"><i class="fas fa-file-pdf"></i> PDF</button>
+                    <button class="bg-purple-500 text-white px-3 py-1 rounded text-sm flex items-center gap-1"><i class="fas fa-image"></i> Foto</button>
+                    <button class="bg-red-500 text-white px-3 py-1 rounded text-sm flex items-center gap-1"><i class="fas fa-video"></i> Vídeo</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEÇÃO: LOGIN -->
+    <section id="login" class="container mx-auto px-4 py-8 bg-gray-50 mt-6 rounded-t-3xl">
+        <h2 class="text-xl font-bold text-center text-gray-800 mb-6">🔐 ÁREA RESTRITA</h2>
+
+        <!-- Login Secretária -->
+        <div class="bg-white rounded-xl shadow p-5 mb-4 border-t-4 border-secretaria">
+            <h3 class="font-bold text-gray-700 mb-3 flex items-center gap-2">
+                <i class="fas fa-user-tie text-secretaria text-xl"></i> Acesso Secretária
+            </h3>
+            <input type="password" placeholder="Senha da Secretária" maxlength="6" class="w-full border p-3 rounded mb-2 text-center text-xl tracking-widest">
+            <button class="w-full bg-secretaria text-white py-3 rounded font-bold">ENTRAR</button>
+            <p class="text-center text-xs text-blue-600 mt-2 cursor-pointer">
+                <i class="fas fa-envelope"></i> Esqueci minha senha
+            </p>
+        </div>
+
+        <!-- Login Professor -->
+        <div class="bg-white rounded-xl shadow p-5 mb-4">
+            <h3 class="font-bold text-gray-700 mb-3">👨‍🏫 Acesso Professor</h3>
+            <input type="password" placeholder="Senha (12345)" maxlength="5" class="w-full border p-3 rounded mb-2 text-center text-xl tracking-widest">
+            <button class="w-full bg-blue-600 text-white py-3 rounded font-bold">ENTRAR</button>
+            <p class="text-center text-xs text-blue-600 mt-2 cursor-pointer">
+                <i class="fas fa-envelope"></i> Esqueci minha senha
+            </p>
+        </div>
+
+        <!-- Login Diretor -->
+        <div class="bg-white rounded-xl shadow p-5">
+            <h3 class="font-bold text-gray-700 mb-3">👤 Acesso Diretor</h3>
+            <input type="password" placeholder="Senha (12345678)" maxlength="8" class="w-full border p-3 rounded mb-2 text-center text-xl tracking-widest">
+            <button class="w-full bg-gray-800 text-white py-3 rounded font-bold">ENTRAR</button>
+            <p class="text-center text-xs text-blue-600 mt-2 cursor-pointer">
+                <i class="fas fa-envelope"></i> Esqueci minha senha
+            </p>
+        </div>
+    </section>
+
+    <!-- 🌟 PAINEL DA SECRETÁRIA 🌟 -->
+    <section class="container mx-auto px-4 py-8 bg-secretaria/10 mt-6 rounded-3xl border border-secretaria/20">
+        <h2 class="text-2xl font-bold text-center text-secretaria mb-2">💼 PAINEL DA SECRETARIA</h2>
+        <p class="text-center text-gray-600 text-sm mb-8">Gestão de Setores, Matrículas e Financeiro</p>
+        
+        <div class="grid grid-cols-1 gap-6">
+
+            <!-- BLOCO: GESTÃO DE SETORES E MATRÍCULAS -->
+            <div class="bg-white rounded-2xl shadow p-5">
+                <h3 class="text-lg font-bold text-setor mb-6 flex items-center gap-2">
+                    <i class="fas fa-sitemap"></i> Setores e Matrículas Individuais
+                </h3>
+
+                <!-- LISTA DOS 10 SETORES COM FORMULÁRIO DE MATRÍCULA DENTRO -->
+                <div class="space-y-6">
+
+                    <!-- ===== SETOR 01 ===== -->
+                    <div class="border-2 border-setor/30 rounded-xl p-4 bg-setor/5">
+                        <div class="mb-3">
+                            <input type="text" value="Setor 01" class="w-full border p-2 rounded font-bold text-setor text-lg mb-1">
+                            <input type="text" placeholder="Pastor responsável" class="w-full border p-1 rounded text-sm text-gray-600">
+                        </div>
+
+                        <!-- FORMULÁRIO DE MATRÍCULA DENTRO DO SETOR -->
+                        <div class="bg-white p-4 rounded-lg border border-dashed">
+                            <h4 class="font-bold text-setor text-sm mb-3">📝 Matricular Aluno Neste Setor</h4>
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                                <input type="text" placeholder="Nome Completo do Aluno" class="w-full border p-2 rounded">
+                                <input type="date" placeholder="Data de Nascimento" class="w-full border p-2 rounded">
+                                <select class="w-full border p-2 rounded">
+                                    <option>Selecione o Módulo</option>
+                                    <option>MÓDULO 1 - 2 a 5 anos</option>
+                                    <option>MÓDULO 2 - 6 a 8 anos</option>
+                                    <option>MÓDULO 3 - 9 a 12 anos</option>
+                                    <option>MÓDULO 4 - Adolescente/Adulto</option>
+                                </select>
+                                <input type="text" placeholder="Nome dos Responsáveis" class="w-full border p-2 rounded">
+                                <input type="tel" placeholder="Telefone / Contato" class="w-full border p-2 rounded">
+                                <input type="email" placeholder="E-mail para recuperar senha" class="w-full border p-2 rounded border-blue-300">
+                                <textarea placeholder="Endereço Completo" class="w-full border p-2 rounded md:col-span-2"></textarea>
+                            </div>
+                            <button class="w-full mt-3 bg-setor text-white py-2 rounded-lg font-bold">
+                                <i class="fas fa-save"></i> SALVAR MATRÍCULA NO SETOR 01
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- ===== SETOR 02 ===== -->
+                    <div class="border-2 border-setor/30 rounded-xl p-4 bg-setor/5">
+                        <div class="mb-3">
+                            <input type="text" value="Setor 02" class="w-full border p-2 rounded font-bold text-setor text
